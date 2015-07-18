@@ -2,11 +2,11 @@ Welcome to the Robik the Robot project wiki!
 
 #Content
 [About]()  
-[Bill of materials]()
-[Robot body]()
+[Bill of materials]()  
+[Robot body]()  
 [Electronics]()  
-[Software components]()
-[Planned extensions]()
+[Software components]()  
+[Planned extensions]()  
 
 
 #Other sources
