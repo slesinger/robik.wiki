@@ -2,7 +2,7 @@ Welcome to the Robik the Robot project wiki!
 
 #Content
 [About](About)  
-[Bill of materials]()  
+[Bill of materials](Bill-of-Materials)  
 [Robot body]()  
 [Electronics]()  
 [Software components]()  
