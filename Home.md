@@ -1,7 +1,7 @@
 Welcome to the Robik the Robot project wiki!
 
 #Content
-[About]()  
+[About](About)  
 [Bill of materials]()  
 [Robot body]()  
 [Electronics]()  
