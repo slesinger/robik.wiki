@@ -6,8 +6,9 @@ Welcome to the Robik the Robot project wiki!
 [Robot body](Robot-Body)  
 [Electronics](Electronics)  
 [ROS](ROS)  
-[Software components]()  
-[Planned extensions]()  
+[Arduino](Arduino)  
+[Robik Driver](Robik-Driver)  
+[Planned extensions](Planned-Extensions)  
 
 
 #Other sources
