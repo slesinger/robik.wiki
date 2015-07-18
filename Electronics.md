@@ -1,5 +1,5 @@
 #Power and Charging
-![Powerswitch](https://drive.google.com/file/d/0B59u2CvwSllVbEJyc0tRa0plb2JxbmlhQlVfcjIwMVlnWjZB/view?usp=sharing)  
+![Powerswitch](https://lh4.googleusercontent.com/CUF715z9ncpfEvVAFFI217XcG2q7mh9QO9OwcR_GhjHIjVbRPSpPtQvD8aV_sumD6_vA7_0jHjd-LQacwmh0zDVIgUR_SQvIGOxc=w1887-h776-rw)  
 All thanks for creating this powerswitch go to Petr Siska  
 
 #Wire cabling
