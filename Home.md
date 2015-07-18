@@ -5,6 +5,7 @@ Welcome to the Robik the Robot project wiki!
 [Bill of materials](Bill-of-Materials)  
 [Robot body]()  
 [Electronics]()  
+[ROS](ROS)  
 [Software components]()  
 [Planned extensions]()  
 
