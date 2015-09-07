@@ -13,3 +13,8 @@ Along with progress on building and improving Robik's functions, sometimes it po
 
 # Move Base
 `http://www.instructables.com/id/Six-wheeled-All-Terrain-Vehicle-6WD/`
+
+# Arm
+7DoF + Gripper
+
+# Gripper
