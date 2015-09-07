@@ -4,6 +4,12 @@ Along with progress on building and improving Robik's functions, sometimes it po
 # Intended usage
 * indoor & clean environment (yes, I also mean our house), capable of passing door-threshold, stairs will not be climbed
 * single arm, both floor and desk surfaces to be reachable for manipulation
+* telescopic torso
+* weight 10-20Kg plus payload
+* Informational screen (tablet) embedded in chest
+* RGB-D sensor (Kinect) tiltable to see manipulation area
+* Computational capability >2x of Jetson TK1
+* Low positioned center of gravity, in the middle of the base
 
 # Move Base
 `http://www.instructables.com/id/Six-wheeled-All-Terrain-Vehicle-6WD/`
