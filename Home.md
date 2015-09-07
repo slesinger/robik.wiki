@@ -8,7 +8,8 @@ Welcome to the Robik the Robot project wiki!
 [ROS](ROS)  
 [Arduino](Arduino)  
 [Robik Driver](Robik-Driver)  
-[Planned extensions](Planned-Extensions)  
+[Planned extensions](Planned-Extensions)
+[Robik-v2](Robik V2)
 
 
 #Other sources
