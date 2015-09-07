@@ -10,9 +10,10 @@ Along with progress on building and improving Robik's functions, sometimes it po
 * RGB-D sensor (Kinect) tiltable to see manipulation area
 * Computational capability >2x of Jetson TK1
 * Low positioned center of gravity, in the middle of the base
+* Omnidirectional base
 
 # Move Base
-`http://www.instructables.com/id/Six-wheeled-All-Terrain-Vehicle-6WD/`
+just idea: `http://www.instructables.com/id/Six-wheeled-All-Terrain-Vehicle-6WD/`
 
 # Arm
 7DoF + Gripper
