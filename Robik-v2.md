@@ -22,7 +22,7 @@ just idea: `http://www.instructables.com/id/Six-wheeled-All-Terrain-Vehicle-6WD/
 # Gripper
 
 # Mechanical schema
-[mechanical_schema_v2]
+[Mechanical schema|mechanical_schema_v2]
 
 # Communication schema
 
