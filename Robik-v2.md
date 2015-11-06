@@ -19,8 +19,26 @@ just idea: [6WD](http://www.instructables.com/id/Six-wheeled-All-Terrain-Vehicle
 # Arm
 7DoF + Gripper
 
-# Gripper
+# Joints
+Caster prefixes fr_, fl_, br_, bl_  
+Arm prefixes r_, l_  
 
+Name|Type
+----|----
+*_wheel_joint
+*_caster_rotation_joint
+torso_lift_joint
+head_pan_joint
+head_tilt_joint
+*_shoulder_pan_joint
+*_shoulder_lift_joint
+*_upper_arm_roll_joint
+*_elbow_flex_joint
+*_forearm_roll_joint
+*_wrist_flex_joint
+*_gripper_joint
+
+# Sensors
 # Mechanical schema
 [[Mechanical schema|mechanical_schema_v2]]
 
