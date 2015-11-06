@@ -37,7 +37,7 @@ head_tilt_joint       |head_pan_link          |head_tilt_link        |
 *_forearm_roll_joint  |*_elbow_flex_link      |*_forearm_roll_link   |
 *_wrist_flex_joint    |*_forearm_roll_link    |*_wrist_flex_link     |
 *_wrist_roll_joint    |*_wrist_flex_link      |*_wrist_roll_link     |
-*_gripper_joint       |
+*_gripper_joint       |*_wrist_roll_link      |*_fingers             |
 
 # Sensors
 # Mechanical schema
