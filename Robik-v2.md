@@ -23,20 +23,21 @@ just idea: [6WD](http://www.instructables.com/id/Six-wheeled-All-Terrain-Vehicle
 Caster prefixes fr_, fl_, br_, bl_  
 Arm prefixes r_, l_  
 
-Name|Type
-----|----
-*_wheel_joint
-*_caster_rotation_joint
-torso_lift_joint
-head_pan_joint
-head_tilt_joint
-*_shoulder_pan_joint
-*_shoulder_lift_joint
-*_upper_arm_roll_joint
-*_elbow_flex_joint
-*_forearm_roll_joint
-*_wrist_flex_joint
-*_gripper_joint
+Name                  |From Link              |To Link               |
+----------------------|-----------------------|----------------------|
+*_wheel_joint         |base_link              |*_caster_rotation_link|
+*_caster_rotation_joint|*_caster_rotation_link|                      |
+torso_lift_joint      |base_link              |torso_lift_link       |
+head_pan_joint        |torso_lift_link        |head_pan_link         |
+head_tilt_joint       |head_pan_link          |head_tilt_link        |
+*_shoulder_pan_joint  |torso_lift_link        |*_shoulder_pan_link   |
+*_shoulder_lift_joint |*_shoulder_pan_link    |*_shoulder_lift_link  |
+*_upper_arm_roll_joint|*_shoulder_lift_link   |*_upper_arm_roll_link |
+*_elbow_flex_joint    |*_upper_arm_roll_link  |*_elbow_flex_link     |
+*_forearm_roll_joint  |*_elbow_flex_link      |*_forearm_roll_link   |
+*_wrist_flex_joint    |*_forearm_roll_link    |*_wrist_flex_link     |
+*_wrist_roll_joint    |*_wrist_flex_link      |*_wrist_roll_link     |
+*_gripper_joint       |
 
 # Sensors
 # Mechanical schema
