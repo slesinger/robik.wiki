@@ -43,7 +43,7 @@ head_tilt_joint       |head_pan_link          |head_tilt_link        |?         
 # Sensors
 Sensors complement actuators
 Sensor Name       |module|connected to|conn. type|command freq|read freq|data size
----------------------------------------------------------------------------
+------------------|------|------------|----------|------------|---------|---------
 base_laser        |base  |base MCU    |serTTL>USB|            |5Hz      |1980B
 dock_camera       |base  |base MCU    |i2c       |            |100Hz    |324B
 finger_front_touch|r_arm |r_arm MCU   |TTL       |            |>10ms    |byte
