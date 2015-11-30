@@ -41,16 +41,17 @@ head_tilt_joint       |head_pan_link          |head_tilt_link        |?         
 *_gripper_joint       |*_wrist_roll_link      |*_fingers             |?                |servo 13kg+transm|
 
 # Sensors
-Sensors complement actuators
-Sensor Name       |module|connected to|conn. type|command freq|read freq|data size
-------------------|------|------------|----------|------------|---------|---------
-base_laser        |base  |base MCU    |serTTL>USB|            |5Hz      |1980B
-dock_camera       |base  |base MCU    |i2c       |            |100Hz    |324B
-finger_front_touch|r_arm |r_arm MCU   |TTL       |            |>10ms    |byte
-finger_rear_touch |r_arm |r_arm MCU   |TTL       |            |>10ms    |byte
-head_light        |head  |base MCU    |TTL       |>200ms      |         |byte
-motion_front      |head  |base MCU    |TTL       |            |>200ms   |byte
-camera_oko        |r_arm |main computr|USB       |            |20Hz     |0.7Mbps
+Sensors complement joints  
+
+Sensor Name       |module|connected to|conn. type|command freq|read freq|data size|
+------------------|------|------------|----------|------------|---------|---------|
+base_laser        |base  |base MCU    |serTTL>USB|            |5Hz      |1980B|
+dock_camera       |base  |base MCU    |i2c       |            |100Hz    |324B|
+finger_front_touch|r_arm |r_arm MCU   |TTL       |            |>10ms    |byte|
+finger_rear_touch |r_arm |r_arm MCU   |TTL       |            |>10ms    |byte|
+head_light        |head  |base MCU    |TTL       |>200ms      |         |byte|
+motion_front      |head  |base MCU    |TTL       |            |>200ms   |byte|
+camera_oko        |r_arm |main computr|USB       |            |20Hz     |0.7Mbps|
   
 # Mechanical schema
 [[Mechanical schema|mechanical_schema_v2]]
