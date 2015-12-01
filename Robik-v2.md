@@ -12,9 +12,19 @@ Along with progress on building and improving Robik's functions, sometimes it po
 * Low positioned center of gravity, in the middle of the base
 * Omnidirectional base
 
+#Requirements
+###Maintenance
+* can be easily put on trestle to avoid physical movement
+* can be turn up side down
+* main parts can be dismounted easily
+
+###Security
+* panic button
+* soft bar around base to ease collisions
+
+
 # Move Base
 
-just idea: [6WD](http://www.instructables.com/id/Six-wheeled-All-Terrain-Vehicle-6WD/)
 
 # Arm
 7DoF + Gripper
