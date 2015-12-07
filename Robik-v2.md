@@ -69,5 +69,13 @@ camera_oko        |r_arm |main computr|USB       |            |20Hz     |0.7Mbps
 # Communication schema
 [drive](https://docs.google.com/drawings/d/1kzqx3OpcewfZYQ0lbeeu2DbVPZVTyZ0T-08efl-D_QU/edit?usp=sharing)
 
+### Main computer to MCU communication
+1. Own frame protocol over SPI
+1. Rosserial over SPI
+con: not supported, need to extend rosserial, SPI bidirectional style is not very compatible
+1. Ros Arduino Bridge (http://wiki.ros.org/ros_arduino_bridge)
+con: no header, no checksum
+1. Rosserial client (need investigation)
+
 # Electrical schema
 Fetch and Freight both have two 12V Sealed Lead Acid (SLA) batteries located in the robot base. The batteries are connected in series, providing the nominal 24V power rail for the robot. These batteries are kept charged by the mainboard (see Charging).  
