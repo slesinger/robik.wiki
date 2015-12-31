@@ -22,3 +22,10 @@ Type ```help``` for more info.
 ```down``` next command  
 ```left``` escape to higher level menu or escape menu  
 ```right``` enter  
+
+# Subscriptions
+```/wiimote/state/buttons[]
+/wiimote/state/linear_acceleration_zeroed
+/wiimote/state/ir_tracking
+/joy/axes[]  (roll,pitch state)
+```
