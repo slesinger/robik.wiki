@@ -23,6 +23,9 @@ Type ```help``` for more info.
 ```left``` escape to higher level menu or escape menu  
 ```right``` enter  
 
+# Pairing Wiimote
+[Pairing PR2 PS3 joystick](http://wiki.ros.org/pr2_teleop/Tutorials/Pairing%20a%20New%20PS3%20Joystick%20with%20the%20PR2)  
+
 # Subscriptions
 ```/wiimote/state/buttons[]
 /wiimote/state/linear_acceleration_zeroed
