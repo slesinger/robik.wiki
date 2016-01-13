@@ -87,4 +87,4 @@ Is ros node at arduino needed?
 
 # Electrical schema
 Fetch and Freight both have two 12V Sealed Lead Acid (SLA) batteries located in the robot base. The batteries are connected in series, providing the nominal 24V power rail for the robot. These batteries are kept charged by the mainboard (see Charging).  
-![This is not an electrical schema yet](https://raw.github.com/slesinger/robik/docs/test2.png)  
+![This is not an electrical schema yet](https://raw.githubusercontent.com/slesinger/robik/master/docs/test2.png)  
