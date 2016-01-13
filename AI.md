@@ -1,5 +1,5 @@
 ![AI hierarchy](https://raw.githubusercontent.com/slesinger/robik/master/docs/images-wiki/ai-schema.png)  
-
+[Edit this is image](https://sketchboard.me/rzJONmpanKKl#/)
 # Skills
 Skill is utilizing physical capabilities of robot. Skill need to be taught (programmed). Skill is general. Skill is used by specific actions.  
 * Drive base
