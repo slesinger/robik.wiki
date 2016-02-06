@@ -25,7 +25,13 @@ Along with progress on building and improving Robik's functions, sometimes it po
 
 # Move Base
 
+### PR2 pictures
+[holonomic wheels](https://www.willowgarage.com/sites/default/files/blog/200904/proxemics-640.jpg)
+[from back](http://people.csail.mit.edu/liuhuan/pr2/072110-calibration-results/gripper_cam_r_072110_liuhuan_1.png)
+[battery detail](https://raw.githubusercontent.com/hcrlab/wiki/master/pr2/img/battery_1.jpg)
 
+*_wheel  
+[Plastic wheel 100mm, 40Kc](http://stavebni-kolecka.heureka.cz/kolecka-plastovy-disk-100mm/)
 # Arm
 7DoF + Gripper
 
