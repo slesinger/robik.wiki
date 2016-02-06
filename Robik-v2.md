@@ -22,6 +22,8 @@ Along with progress on building and improving Robik's functions, sometimes it po
 * panic button
 * soft bar around base to ease collisions
 
+# PR2
+[PR2 blog  ](http://www.willowgarage.com/blog?page=29)  
 
 # Move Base
 
