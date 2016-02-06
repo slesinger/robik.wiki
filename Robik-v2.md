@@ -24,7 +24,7 @@ Along with progress on building and improving Robik's functions, sometimes it po
 
 # PR2
 [PR2 blog  ](http://www.willowgarage.com/blog?page=29)  
-
+[DynaMaid](http://www.ais.uni-bonn.de/nimbro/images/robots/@home/NimbRo@Home_2009_Dynamaid_Grasping.jpg)
 # Move Base
 
 ### PR2 pictures
