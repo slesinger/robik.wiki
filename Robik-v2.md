@@ -33,7 +33,13 @@ Along with progress on building and improving Robik's functions, sometimes it po
 [battery detail](https://raw.githubusercontent.com/hcrlab/wiki/master/pr2/img/battery_1.jpg)
 
 *_wheel  
-[Plastic wheel 100mm, 40Kc](http://stavebni-kolecka.heureka.cz/kolecka-plastovy-disk-100mm/)
+[Plastic wheel 100mm, 40Kc](http://stavebni-kolecka.heureka.cz/kolecka-plastovy-disk-100mm/)  
+
+Motor
+8x MG995 servo Working Torque: 13kg/cm; Rotate Speed : 53-62R/M  
+Original Robik's motor:  
+80RPM 12V DC geared motor, Current: 0.05A, Torque:  3kg/cm
+
 # Arm
 7DoF + Gripper
 
