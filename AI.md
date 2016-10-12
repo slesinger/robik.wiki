@@ -41,7 +41,9 @@ Multiple permanent actions can be performed in parallel, ale together with other
 # Alexa skills
 [https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/supported-phrases-to-begin-a-conversation]  
 [https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/choosing-the-invocation-name-for-an-alexa-skill]  
-* Alexa, tell me _robot status_  
+* Alexa, _robot status_
+* Alexa, ask _robot status_ about {status_type}
+* Alexa, use _robot status_ to power off  
 * Alexa, use _volume control_ to {mute}
 * Alexa, use _volume control_ to {unmute}
 * Alexa, ask _volume control_ to set volume to {volume}
