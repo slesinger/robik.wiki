@@ -37,3 +37,19 @@ Action is a specific usage of a learned skill. It needs to be provided by requir
 
 # Permanent actions
 Multiple permanent actions can be performed in parallel, ale together with other action.  
+
+# Alexa skills
+[https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/supported-phrases-to-begin-a-conversation]  
+[https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/choosing-the-invocation-name-for-an-alexa-skill]  
+* Alexa, tell me _robot status_  
+* Alexa, use _volume control_ to {mute}
+* Alexa, use _volume control_ to {unmute}
+* Alexa, ask _volume control_ to set volume to {volume}
+* Alexa, ask _power control_ to shutdown
+* Alexa, ask _power control_ to charge batteries
+* Alexa, _move robot_ to {docking station}
+
+
+
+
+
