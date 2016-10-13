@@ -1,26 +1,6 @@
 # Motivation
 Along with progress on building and improving Robik's functions, sometimes it pops up that earlier design lacks certain capabilities. Design issues that can be fixed in the existing setup are fixed but there are also issues that requires significant changes. This document targets to gather requirements on new complete rebuild - a major version: 2
 
-# Intended usage
-* indoor & clean environment (yes, I also mean our house), capable of passing door-threshold, stairs will not be climbed
-* single arm, both floor and desk surfaces to be reachable for manipulation
-* telescopic torso
-* weight 10-20Kg plus payload
-* Informational screen (tablet) embedded in chest
-* RGB-D sensor (Kinect) tiltable to see manipulation area
-* Computational capability >2x of Jetson TK1
-* Low positioned center of gravity, in the middle of the base
-* Omnidirectional base
-
-#Requirements
-###Maintenance
-* can be easily put on trestle to avoid physical movement
-* can be turn up side down
-* main parts can be dismounted easily
-
-###Security
-* panic button
-* soft bar around base to ease collisions
 
 # PR2
 [PR2 blog  ](http://www.willowgarage.com/blog?page=29)  
