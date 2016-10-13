@@ -1,24 +1,10 @@
 # Motivation
 Along with progress on building and improving Robik's functions, sometimes it pops up that earlier design lacks certain capabilities. Design issues that can be fixed in the existing setup are fixed but there are also issues that requires significant changes. This document targets to gather requirements on new complete rebuild - a major version: 2
 
+>See wiki in Bobik repository  
 
-# PR2
-[PR2 blog  ](http://www.willowgarage.com/blog?page=29)  
-[DynaMaid](http://www.ais.uni-bonn.de/nimbro/images/robots/@home/NimbRo@Home_2009_Dynamaid_Grasping.jpg)
 # Move Base
 
-### PR2 pictures
-[holonomic wheels](https://www.willowgarage.com/sites/default/files/blog/200904/proxemics-640.jpg)
-[from back](http://people.csail.mit.edu/liuhuan/pr2/072110-calibration-results/gripper_cam_r_072110_liuhuan_1.png)
-[battery detail](https://raw.githubusercontent.com/hcrlab/wiki/master/pr2/img/battery_1.jpg)
-
-*_wheel  
-[Plastic wheel 100mm, 40Kc](http://stavebni-kolecka.heureka.cz/kolecka-plastovy-disk-100mm/)  
-
-Motor
-8x MG995 servo Working Torque: 13kg/cm; Rotate Speed : 53-62R/M  
-Original Robik's motor:  
-80RPM 12V DC geared motor, Current: 0.05A, Torque:  3kg/cm
 
 # Arm
 7DoF + Gripper
@@ -57,48 +43,4 @@ head_light        |head  |base MCU    |TTL       |>200ms      |         |byte|
 motion_front      |head  |base MCU    |TTL       |            |>200ms   |byte|
 camera_oko        |r_arm |main computr|USB       |            |20Hz     |0.7Mbps|
   
-# Mechanical schema
-[[Mechanical schema|mechanical_schema_v2]]
-
-# Communication schema
-[drive](https://docs.google.com/drawings/d/1kzqx3OpcewfZYQ0lbeeu2DbVPZVTyZ0T-08efl-D_QU/edit?usp=sharing)
-
-### Main computer to MCU communication
-1. Own frame protocol over SPI
-1. Rosserial arduino over SPI
-con--: not supported, need to extend rosserial, SPI bidirectional style is not very compatible
-1. Rosserial over USB
-adv: serialization
-con: slow USB, max 30mps
-1. Ros Arduino Bridge (http://wiki.ros.org/ros_arduino_bridge)
-con: no header, no checksum
-1. Rosserial client
-pro: nice interface
-con: need to implement SPI layer
-?? check if there are checksum
-
-Is ros node at arduino needed?  
-
-# Electrical schema
-Fetch and Freight both have two 12V Sealed Lead Acid (SLA) batteries located in the robot base. The batteries are connected in series, providing the nominal 24V power rail for the robot. These batteries are kept charged by the mainboard (see Charging).  
-![Electrical schema](https://raw.githubusercontent.com/slesinger/robik/master/docs/images-wiki/bobik-electrical-schema.png)  
-[Edit this is image](https://sketchboard.me/Tz9HDHNlnLGF#/)
-
-# PLM requirements
-- browsable/editable online
-- electrical schema, mechanical schema
-- database storage
-- graph visualisation
-- reports on parts, price,..
-- link handdrawings, freecad models
-- part template
-
-Data model  
-- unique id within system, i.e. tor01-servo014
-- human label, i.e. head pitch servo
-- status (identified, being designed, designed, order material, waiting for material, ready to produce, finished, postponed, cancelled, needs revisit)
-- type (also linked to template based on), i.e. servo, motor, printed part, wooden part, wheel, buck, connector
-- joints array
-  -- id (unique within inputs, will connect to wire or joint)
-  -- type (input wire, output wire, fixed screw, bearing)
 
