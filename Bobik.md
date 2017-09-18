@@ -41,6 +41,7 @@ finger_front_touch|r_arm |r_arm MCU   |TTL       |            |>10ms    |byte|
 finger_rear_touch |r_arm |r_arm MCU   |TTL       |            |>10ms    |byte|
 head_light        |head  |base MCU    |TTL       |>200ms      |         |byte|
 motion_front      |head  |base MCU    |TTL       |            |>200ms   |byte|
-camera_oko        |r_arm |main computr|USB       |            |20Hz     |0.7Mbps|
+camera_oko        |r_arm |main comp   |USB       |            |20Hz     |0.7Mbps|
+feedback_{positive and negative}|control|main comp nebo ardu|GPIO| |> 10Hz|byte|
   
 
